@@ -1,8 +1,8 @@
 **Navigation:**  
 ➡️ [[Overview — Regression Tools|Regression-Overview]]  
 ➡️ [[Training Models|Regression-Training]]  
-➡️ [[Using Models in Robot Code|Regression-Using-Models]]  
-➡️ [[Accuracy Tips|Regression-Accuracy-Tips]]  
+➡️ [[Using Models in Robot Code|Regression-integration]]  
+➡️ [[Accuracy Tips|Regression-Tips]]  
 
 # **Data Collection Workflow**
 ### *How the Robot Records, Publishes, and Labels Shot Telemetry*
