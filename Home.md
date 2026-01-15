@@ -56,6 +56,17 @@ A navigation and decision‑making system for autonomous routines.
 
 ---
 
+## **PhotonVision**
+AprilTag‑based vision processing and field‑relative localization.
+
+- Overview — PhotonVision  
+- Quick Start Guide  
+- Pose Estimation & Field Localization  
+- Integrating with VisionSystem  
+- Debugging & Tuning  
+
+---
+
 ## **Regression Model Tools**
 Tools for building and applying regression‑based control models.
 
