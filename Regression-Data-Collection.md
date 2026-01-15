@@ -1,7 +1,7 @@
 **Navigation:**  
 ➡️ [[Overview — Regression Tools|Regression-Overview]]  
 ➡️ [[Training Models|Regression-Training]]  
-➡️ [[Using Models in Robot Code|Regression-integration]]  
+➡️ [[Using Models in Robot Code|Regression-Integration]]  
 ➡️ [[Accuracy Tips|Regression-Tips]]  
 
 # **Data Collection Workflow**
@@ -96,8 +96,8 @@ As the robot collects more shots, the model becomes more accurate and more relia
 ---
 
 # **Where to Go Next**
-➡️ [[Training Models|Regression-Training-Models]]  
+➡️ [[Training Models|Training-Models]]  
 Learn how to turn your collected CSV data into a trained regression model.
 
-➡️ [[Using Models in Robot Code|Regression-Using-Models]]  
+➡️ [[Using Models in Robot Code|Regression-Integration]]  
 Integrate the trained model into your shooter subsystem.
