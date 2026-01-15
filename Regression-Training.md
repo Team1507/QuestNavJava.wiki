@@ -1,8 +1,8 @@
 **Navigation:**  
 ➡️ [[Overview — Regression Tools|Regression-Overview]]  
 ➡️ [[Data Collection Workflow|Regression-Data-Collection]]  
-➡️ [[Using Models in Robot Code|Regression-Using-Models]]  
-➡️ [[Accuracy Tips|Regression-Accuracy-Tips]]  
+➡️ [[Using Models in Robot Code|Regression-Integration]]  
+➡️ [[Accuracy Tips|Regression-Tips]]  
 
 # **Training Models**
 ### *Turning Labeled Shot Data Into a Predictive Shooter Model*
