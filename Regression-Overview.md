@@ -1,8 +1,8 @@
 **Navigation:**  
 ➡️ [[Data Collection Workflow|Regression-Data-Collection]]  
 ➡️ [[Training Models|Regression-Training]]  
-➡️ [[Using Models in Robot Code|Regression-Using-Models]]  
-➡️ [[Accuracy Tips|Regression-Accuracy-Tips]]  
+➡️ [[Using Models in Robot Code|Regression-Integration]]  
+➡️ [[Accuracy Tips|Regression-Tips]]  
 
 # **Shooter Regression Tools — Overview**
 ### *Learning‑Based RPM Prediction for Consistent, Data‑Driven Shooting*
