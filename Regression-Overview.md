@@ -1,6 +1,6 @@
 **Navigation:**  
 ➡️ [[Data Collection Workflow|Regression-Data-Collection]]  
-➡️ [[Training Models|Training-Models]]  
+➡️ [[Training Models|Regression-Training]]  
 ➡️ [[Using Models in Robot Code|Regression-Using-Models]]  
 ➡️ [[Accuracy Tips|Regression-Accuracy-Tips]]  
 
