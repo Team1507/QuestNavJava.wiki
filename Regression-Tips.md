@@ -2,7 +2,7 @@
 ➡️ [[Overview — Regression Tools|Regression-Overview]]  
 ➡️ [[Data Collection Workflow|Regression-Data-Collection]]  
 ➡️ [[Training Models|Regression-Training]]  
-➡️ [[Using Models in Robot Code|Regression-Using-Models]]  
+➡️ [[Using Models in Robot Code|Regression-Integration]]  
 
 # **Accuracy Tips**
 ### *Improving Data Quality, Model Reliability, and On‑Field Performance*
