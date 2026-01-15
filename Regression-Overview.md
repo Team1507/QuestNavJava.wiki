@@ -97,11 +97,11 @@ These tools are designed for:
 ➡️ [[Data Collection Workflow|Regression-Data-Collection]]  
 Learn how the robot records and publishes shot telemetry.
 
-➡️ [[Training Models|Regression-Training-Models]]  
+➡️ [[Training Models|Regression-Training]]  
 See how to train the regression model and generate model.json.
 
-➡️ [[Using Models in Robot Code|Regression-Using-Models]]  
+➡️ [[Using Models in Robot Code|Regression-Integration]]  
 Integrate the trained model into your shooter subsystem.
 
-➡️ [[Accuracy Tips|Regression-Accuracy-Tips]]  
+➡️ [[Accuracy Tips|Regression-Tips]]  
 Improve data quality and model performance.
