@@ -1,8 +1,7 @@
 
 # **📚 Robotics Mentor Toolkit — Sidebar**
 
-## **🏠 Home**
-- [[Home|Home]]
+## **🏠 [[Home|Home]]**
 
 ---
 
