@@ -113,5 +113,5 @@ This is the foundation for advanced features like multi‑shot prediction, ball�
 ---
 
 # **Where to Go Next**
-➡️ [[Accuracy Tips|Regression-Accuracy-Tips]]  
+➡️ [[Accuracy Tips|Regression-Tips]]  
 Learn how to improve data quality and model performance.
