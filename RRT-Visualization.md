@@ -35,29 +35,27 @@ This is **not** generated from your robot — it’s a hand‑crafted SVG so Git
 
 ---
 
-# **Example RRT Tree (SVG Visualization)**  
-
-<html>
-<div style="border:1px solid #ccc; padding:10px; width:600px;">
+# **Example RRT Tree (SVG Visualization)** 
+ 
 <svg width="600" height="400">
 
   <!-- Field background -->
-  <rect x="0" y="0" width="600" height="400" fill="#f8f8f8" stroke="#ccc"/>
+  <rect x="0" y="0" width="600" height="400" fill="#f0f0f0" stroke="black"/>
 
   <!-- Obstacle polygon -->
   <polygon points="260,120 340,120 380,200 340,280 260,280 220,200"
-           fill="#ffe0e0" stroke="#cc6666" stroke-width="2"/>
+           fill="#ffcccc" stroke="red" stroke-width="2"/>
 
   <!-- RRT edges -->
-  <line x1="50" y1="350" x2="120" y2="300" stroke="#999"/>
-  <line x1="120" y1="300" x2="180" y2="260" stroke="#999"/>
-  <line x1="180" y1="260" x2="240" y2="220" stroke="#999"/>
-  <line x1="240" y1="220" x2="300" y2="180" stroke="#999"/>
-  <line x1="300" y1="180" x2="360" y2="150" stroke="#999"/>
-  <line x1="360" y1="150" x2="420" y2="140" stroke="#999"/>
-  <line x1="420" y1="140" x2="500" y2="100" stroke="#999"/>
+  <line x1="50" y1="350" x2="120" y2="300" stroke="#888"/>
+  <line x1="120" y1="300" x2="180" y2="260" stroke="#888"/>
+  <line x1="180" y1="260" x2="240" y2="220" stroke="#888"/>
+  <line x1="240" y1="220" x2="300" y2="180" stroke="#888"/>
+  <line x1="300" y1="180" x2="360" y2="150" stroke="#888"/>
+  <line x1="360" y1="150" x2="420" y2="140" stroke="#888"/>
+  <line x1="420" y1="140" x2="500" y2="100" stroke="#888"/>
 
-  <!-- Additional branches -->
+  <!-- Extra branches -->
   <line x1="180" y1="260" x2="200" y2="300" stroke="#bbb"/>
   <line x1="200" y1="300" x2="240" y2="330" stroke="#bbb"/>
   <line x1="240" y1="330" x2="300" y2="340" stroke="#bbb"/>
@@ -65,19 +63,19 @@ This is **not** generated from your robot — it’s a hand‑crafted SVG so Git
   <line x1="240" y1="220" x2="260" y2="180" stroke="#bbb"/>
   <line x1="260" y1="180" x2="280" y2="140" stroke="#bbb"/>
 
-  <!-- Final path (highlighted) -->
+  <!-- Final path -->
   <polyline points="50,350 120,300 180,260 240,220 300,180 360,150 420,140 500,100"
-            fill="none" stroke="#0074D9" stroke-width="3"/>
+            fill="none" stroke="blue" stroke-width="3"/>
 
-  <!-- Start and goal -->
-  <circle cx="50" cy="350" r="6" fill="#2ECC40"/>
+  <!-- Start -->
+  <circle cx="50" cy="350" r="6" fill="green"/>
   <text x="60" y="355" font-size="12">Start</text>
 
-  <circle cx="500" cy="100" r="6" fill="#FF4136"/>
+  <!-- Goal -->
+  <circle cx="500" cy="100" r="6" fill="red"/>
   <text x="510" y="105" font-size="12">Goal</text>
 
 </svg>
-</div>
 
 This produces a clean, readable diagram showing:
 
