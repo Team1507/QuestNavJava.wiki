@@ -36,6 +36,7 @@
 
 ## **👁️ PhotonVision**
 - [[Overview — PhotonVision|PhotonVision-Overview]]  
+- [[Quick Start Guide|PhotonVision-Quick-Start]]  
 - [[Pose Estimation & Field Localization|PhotonVision-Pose]]  
 - [[Integrating with VisionSystem|PhotonVision-Integration]]  
 - [[Debugging & Tuning|PhotonVision-Debugging]]  
