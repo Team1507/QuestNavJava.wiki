@@ -1,5 +1,5 @@
 **Navigation:**  
-➡️ [[Overview — Regression Tools|Shooter-Regression-Overview]]  
+➡️ [[Overview — Regression Tools|Regression-Overview]]  
 ➡️ [[Training Models|Regression-Training]]  
 ➡️ [[Using Models in Robot Code|Regression-Using-Models]]  
 ➡️ [[Accuracy Tips|Regression-Accuracy-Tips]]  
