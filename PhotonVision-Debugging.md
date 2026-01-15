@@ -215,9 +215,3 @@ Use this checklist to validate your system on a real field.
 - Using single‑tag solves at long distances  
 - Camera not mounted rigidly  
 - Expecting vision to work with no visible tags  
-
----
-
-## Where to Go Next
-- [[Integration Guide|PhotonVision-Integration]]  
-- [[Pose Estimation & Field Localization|PhotonVision-Pose]]
