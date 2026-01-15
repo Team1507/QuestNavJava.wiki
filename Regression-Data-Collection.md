@@ -96,7 +96,7 @@ As the robot collects more shots, the model becomes more accurate and more relia
 ---
 
 # **Where to Go Next**
-➡️ [[Training Models|Training-Models]]  
+➡️ [[Training Models|Regression-Training]]  
 Learn how to turn your collected CSV data into a trained regression model.
 
 ➡️ [[Using Models in Robot Code|Regression-Integration]]  
