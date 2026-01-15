@@ -1,6 +1,7 @@
-**Navigation:**  
-➡️ [[← Back to Shooter PID Tuner|Shooter-PID-Tuner]]
-➡️ [[Quick Start Guide →|Shooter-PID-Tuner-Quick-Start]]
+Navigation: 
+⬅️ [[Quick Start Guide|Shooter-PID-Tuner-Quick-Start]] 
+➡️ [[Shooter PID Tuner Overview|Shooter-PID-Tuner]] 
+➡️ [[Back to Documentation Index|Home]]
 
 # **Technical Report: CmdShooterPIDTuner Java Class**  
 ### *A Comprehensive Framework for Telemetry‑Driven PID Tuning in Shooter Subsystems*
