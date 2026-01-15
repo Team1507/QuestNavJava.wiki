@@ -101,8 +101,8 @@ More data → better model.
 ---
 
 # **Where to Go Next**
-➡️ [[Using Models in Robot Code|Regression-Using-Models]]  
+➡️ [[Using Models in Robot Code|Regression-Integration]]  
 Learn how the robot loads and evaluates the trained model.
 
-➡️ [[Accuracy Tips|Regression-Accuracy-Tips]]  
+➡️ [[Accuracy Tips|Regression-Tips]]  
 Improve data quality and model performance.
