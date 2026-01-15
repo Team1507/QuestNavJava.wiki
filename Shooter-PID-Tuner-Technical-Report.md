@@ -1,4 +1,5 @@
-[[← Back to Shooter PID Tuner|Shooter-PID-Tuner]]
+**Navigation:**  
+➡️ [[← Back to Shooter PID Tuner|Shooter-PID-Tuner]]
 [[Quick Start Guide →|Shooter-PID-Tuner-Quick-Start]]
 
 # **Technical Report: CmdShooterPIDTuner Java Class**  
