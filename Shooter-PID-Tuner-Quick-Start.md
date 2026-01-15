@@ -1,5 +1,5 @@
 **Navigation:**  
-➡️ [[Shooter PID Tuner Overview|Shooter-PID-Tuner]]  
+➡️ [[Overview - Shooter PID Tuner|Shooter-PID-Tuner]]  
 ➡️ [[Full Technical Report|Shooter-PID-Tuner-Technical-Report]]
 
 # **Shooter PID Tuner — Quick Start Guide**
