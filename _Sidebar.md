@@ -54,8 +54,6 @@
 - [[Overview — Navigation Nodes|Nodes-Overview]]
 - [[How to Use Nodes|Nodes-Implementation]]
 - [[Node Categories & Field Map|Nodes-Categories]]
-- [[Integrating Nodes with QuestNav|Nodes-QuestNav]]
-- [[Integrating Nodes with RRT|Nodes-RRT]]
 - [[Approach Nodes Explained|Nodes-Approach]]
 - [[Updating Nodes for New Fields|Nodes-Updating]]
 
