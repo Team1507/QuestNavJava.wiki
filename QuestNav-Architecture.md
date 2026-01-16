@@ -2,7 +2,6 @@
 
 **Navigation:**  
 ➡️ [[What Is QuestNav|QuestNav-Overview]]  
-➡️ [[Creating Navigation Nodes|QuestNav-Nodes]]  
 ➡️ [[Integrating with RobotContainer|QuestNav-Integration]]  
 ➡️ [[Example Autonomous Routines|QuestNav-Examples]]  
 
