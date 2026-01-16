@@ -214,9 +214,6 @@ It also makes QuestNav easy to extend with:
 ---
 
 # **Where to Go Next**
-➡️ [[Creating Navigation Nodes|QuestNav-Nodes]]  
-Define your field locations and build your navigation graph.
-
 ➡️ [[Integrating with RobotContainer|QuestNav-Integration]]  
 Add QuestNav to your robot code and bind commands.
 
