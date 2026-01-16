@@ -39,12 +39,25 @@
 - [[Integrating with VisionSystem|PhotonVision-Integration]]  
 - [[Debugging & Tuning|PhotonVision-Debugging]]  
 
+---
+
 ## **📐 Regression Model Tools**
 - [[Overview — Regression Tools|Regression-Overview]]
 - [[Data Collection Workflow|Regression-Data-Collection]]
 - [[Training Models|Regression-Training]]
 - [[Using Models in Robot Code|Regression-Integration]]
 - [[Accuracy Tips|Regression-Tips]]
+
+---
+
+## 🧭 Navigation Nodes
+- [[Overview — Navigation Nodes|Nodes-Overview]]
+- [[How to Use Nodes|Nodes-Implementation]]
+- [[Node Categories & Field Map|Nodes-Categories]]
+- [[Integrating Nodes with QuestNav|Nodes-QuestNav]]
+- [[Integrating Nodes with RRT|Nodes-RRT]]
+- [[Approach Nodes Explained|Nodes-Approach]]
+- [[Updating Nodes for New Fields|Nodes-Updating]]
 
 ---
 
