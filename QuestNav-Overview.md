@@ -122,9 +122,6 @@ QuestNav is designed for:
 ➡️ [[Architecture|QuestNav-Architecture]]  
 Learn how QuestNav is structured internally.
 
-➡️ [[Creating Navigation Nodes|QuestNav-Nodes]]  
-Define your field locations and build your navigation graph.
-
 ➡️ [[Integrating with RobotContainer|QuestNav-Integration]]  
 Add QuestNav to your robot code and bind commands.
 
