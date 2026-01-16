@@ -61,6 +61,15 @@
 
 ---
 
+## 🤖 Autonomous Programming
+- [[Auto Sequence Generator — Overview|AutoSequence-Overview]]
+- [[How the AutoSequence Builder Works|AutoSequence-Architecture]]
+- [[Writing Autonomous Routines|AutoSequence-Routines]]
+- [[Extending AutoSequence (Student Guide)|AutoSequence-Extending]]
+- [[Selecting Autos in RobotContainer|AutoSequence-Chooser]]
+
+---
+
 ## **🛠 Utilities & Shared Tools**
 - [[Math Utilities|Utilities-Math]]
 - [[Logging Tools|Utilities-Logging]]
