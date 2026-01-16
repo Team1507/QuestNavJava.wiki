@@ -217,12 +217,3 @@ return Commands.sequence(
 ```
 
 This is a complete, competition‑ready autonomous path.
-
----
-
-# **Where to Go Next**
-➡️ [[Creating Navigation Nodes|QuestNav-Nodes]]  
-Define your field locations and build your navigation graph.
-
-➡️ [[Integrating with RobotContainer|QuestNav-Integration]]  
-Connect QuestNav to your drivetrain and command system.
