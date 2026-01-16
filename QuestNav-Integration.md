@@ -3,7 +3,6 @@
 **Navigation:**  
 ➡️ [[What Is QuestNav|QuestNav-Overview]]  
 ➡️ [[Architecture|QuestNav-Architecture]]  
-➡️ [[Creating Navigation Nodes|QuestNav-Nodes]]  
 ➡️ [[Example Autonomous Routines|QuestNav-Examples]]  
 
 # **Integrating QuestNav with RobotContainer**
@@ -197,5 +196,5 @@ Your robot becomes field‑aware, node‑driven, and ready for advanced autonomo
 ➡️ [[Example Autonomous Routines|QuestNav-Examples]]  
 See how QuestNav nodes are used to build real autonomous paths.
 
-➡️ [[Creating Navigation Nodes|QuestNav-Nodes]]  
+➡️ [[Example Autonomous Routines|QuestNav-Examples]]  
 Define your field locations and build your navigation graph.
