@@ -195,6 +195,3 @@ Your robot becomes field‑aware, node‑driven, and ready for advanced autonomo
 # **Where to Go Next**
 ➡️ [[Example Autonomous Routines|QuestNav-Examples]]  
 See how QuestNav nodes are used to build real autonomous paths.
-
-➡️ [[Example Autonomous Routines|QuestNav-Examples]]  
-Define your field locations and build your navigation graph.
