@@ -1,5 +1,5 @@
 
-# **📚 Robotics Mentor Toolkit — Sidebar**
+# **📚 Robotics Mentor Toolkit**
 
 ## **🏠 [[Home|Home]]**
 
