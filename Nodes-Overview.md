@@ -1,5 +1,13 @@
 # **🧭 Navigation Nodes — Overview**
 
+**Navigation:**  
+➡️ [[How to Use Nodes|Nodes-Implementation]]  
+➡️ [[Node Categories & Field Map|Nodes-Categories]]  
+➡️ [[Approach Nodes Explained|Nodes-Approach]]  
+➡️ [[Updating Nodes for New Fields|Nodes-Updating]]  
+
+---
+
 Navigation Nodes provide a **shared vocabulary for field locations** within your robot’s navigation system. They represent meaningful points on the field — not as raw coordinates, but as **named, semantic positions** that your code can reference consistently and intuitively.
 
 Nodes act as the bridge between **navigation**, **path planning**, **vision**, and **autonomous routines**, giving every subsystem a common understanding of “where things are” on the field.
