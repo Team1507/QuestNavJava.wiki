@@ -15,6 +15,15 @@
 
 ---
 
+## 🧭 Navigation Nodes
+- [[Overview — Navigation Nodes|Nodes-Overview]]
+- [[How to Use Nodes|Nodes-Implementation]]
+- [[Node Categories & Field Map|Nodes-Categories]]
+- [[Approach Nodes Explained|Nodes-Approach]]
+- [[Updating Nodes for New Fields|Nodes-Updating]]
+
+---
+
 ## **🗺️ RRT Path Generator**
 - [[Overview — RRT Path Generator|RRT-Overview]]
 - [[Generating Paths|RRT-Generating-Paths]]
@@ -29,6 +38,7 @@
 - [[Architecture|QuestNav-Architecture]]
 - [[Integrating with RobotContainer|QuestNav-Integration]]
 - [[Example Autonomous Routines|QuestNav-Examples]]
+- [[Integrating Nodes with QuestNav|Nodes-QuestNav]]
 
 ---
 
@@ -47,15 +57,6 @@
 - [[Training Models|Regression-Training]]
 - [[Using Models in Robot Code|Regression-Integration]]
 - [[Accuracy Tips|Regression-Tips]]
-
----
-
-## 🧭 Navigation Nodes
-- [[Overview — Navigation Nodes|Nodes-Overview]]
-- [[How to Use Nodes|Nodes-Implementation]]
-- [[Node Categories & Field Map|Nodes-Categories]]
-- [[Approach Nodes Explained|Nodes-Approach]]
-- [[Updating Nodes for New Fields|Nodes-Updating]]
 
 ---
 
